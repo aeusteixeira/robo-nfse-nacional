@@ -63,3 +63,7 @@ Só foi usado com emitente de São Paulo/SP. Em outra cidade, comece pelo `--tes
 ```
 .venv\Scripts\python -m unittest
 ```
+
+## Licença
+
+[MIT](LICENSE). Use por sua conta e risco: quem emite é responsável pelas próprias notas.
