@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2026-0001",
+    "documento": "11222333000181",
+    "valor": 299.00,
+    "descricao": "Mensalidade do sistema - pagamento de 10/12/2026"
+  },
+  {
+    "id": "2026-0002",
+    "documento": "52998224725",
+    "valor": "1250,50",
+    "descricao": "Desenvolvimento de relatório sob medida",
+    "competencia": "2026-12-15",
+    "servico": "desenvolvimento"
+  }
+]

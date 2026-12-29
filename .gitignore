@@ -1,0 +1,11 @@
+# nada com dado de empresa ou de cliente entra no repositório
+/*.csv
+/*.json
+/*.toml
+!/config.exemplo.toml
+*.xml
+*.pdf
+*.log
+*.tmp
+.venv/
+__pycache__/

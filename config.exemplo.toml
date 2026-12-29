@@ -1,0 +1,30 @@
+# Copie para config.toml e preencha com os dados da sua empresa.
+# Os códigos de serviço são só exemplo: confirme os seus com o contador.
+
+servico_padrao = "licenciamento"
+
+[emitente]
+cnpj = "11.222.333/0001-81"
+
+[prestacao]
+municipio_ibge = "3550308"
+municipio_nome = "São Paulo/SP"
+
+[simples]
+# 1 = tributos federais e municipal pelo Simples Nacional
+# 2 = federais pelo Simples e ISSQN pela NFS-e
+# 3 = federais e municipal pela NFS-e
+regime_apuracao = 1
+aliquota = "6,00"
+
+# Um bloco por tipo de serviço. O nome (licenciamento, desenvolvimento...) vai na coluna "servico".
+# codigo_municipal é o complemento da sua prefeitura; apague a linha se ela não usa.
+[servicos.licenciamento]
+codigo_nacional = "01.05.01"
+codigo_municipal = "001"
+nbs = "111032200"
+
+[servicos.desenvolvimento]
+codigo_nacional = "01.04.01"
+codigo_municipal = "001"
+nbs = "115022000"
